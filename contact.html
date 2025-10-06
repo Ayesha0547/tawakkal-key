@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Tawakkal Key</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-dark text-light">
+
+<!-- Navbar Start -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top border-bottom" style="border-color:#50C878;">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html" style="color:#50C878;">Tawakkal Key</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link text-light" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Right Side -->
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link text-light" href="wishlist.html"><i class="bi bi-heart"></i> Wishlist</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="cart.html"><i class="bi bi-cart"></i> Cart</a></li>
+        
+        <!-- Account Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-light" href="#" id="accountDropdown" role="button" data-bs-toggle="dropdown">
+            <i class="bi bi-person"></i> Account
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end bg-dark">
+            <li><a class="dropdown-item text-light" href="login.html">Login</a></li>
+            <li><a class="dropdown-item text-light" href="signup.html">Signup</a></li>
+            <li><a class="dropdown-item text-light" href="account.html">My Account</a></li>
+            <li><a class="dropdown-item text-light" href="orders.html">Orders</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <!-- Get Started Button -->
+      <a href="products.html" class="btn ms-3" style="background:#50C878; color:white; border:none;">Get Started</a>
+    </div>
+  </div>
+</nav>
+<!-- Navbar End -->
+
+
+  <!-- Header -->
+  <header class="py-5 mt-5 bg-black text-center border-bottom border-secondary">
+    <div class="container">
+      <h1 class="fw-bold display-5">Contact Us</h1>
+      <p class="text-secondary">We’re here to assist you with any inquiries.</p>
+    </div>
+  </header>
+
+  <!-- Contact Info + Form -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Contact Info -->
+        <div class="col-lg-5">
+          <div class="card bg-black text-light border-secondary shadow p-4">
+            <h4 class="fw-bold mb-3">Tawakkal Key</h4>
+            <p><strong>Owner:</strong> Furqan Farooq Nini</p>
+            <p><strong>Shop Address:</strong><br>
+              Shop # 59, Prime Centre, Plaza Square,<br>
+              M.A Jinnah Road, Karachi, Pakistan
+            </p>
+            <p><strong>Phone:</strong> <a href="tel:+923332451002" class="text-accent">+92 333 2451002</a></p>
+            <p><strong>Email:</strong> <a href="mailto:furqanmemonmemon@gmail.com" class="text-accent">furqanmemonmemon@gmail.com</a></p>
+            
+            <h5 class="fw-bold mt-4">Follow Us</h5>
+            <a href="https://www.facebook.com/share/1CF5DJrzRi/?mibextid=wwXIfr" target="_blank" class="btn btn-outline-light btn-sm me-2">Facebook</a>
+            <a href="https://whatsapp.com/channel/0029VaIIgHbHbFV3JWQwPm2g" target="_blank" class="btn btn-outline-success btn-sm">WhatsApp Channel</a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="col-lg-7">
+          <div class="card bg-black text-light border-secondary shadow p-4">
+            <h4 class="fw-bold mb-3">Send Us a Message</h4>
+            <form>
+              <div class="mb-3">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control bg-dark text-light border-secondary" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Your Email</label>
+                <input type="email" class="form-control bg-dark text-light border-secondary" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea class="form-control bg-dark text-light border-secondary" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-accent w-100">Send Message</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section class="pb-5">
+    <div class="container">
+      <div class="card bg-black border-secondary shadow p-3">
+        <h5 class="fw-bold mb-3">Find Us on Map</h5>
+        <iframe src="https://www.google.com/maps?q=Prime+Centre,+Plaza+Square,+M.A+Jinnah+Road,+Karachi&output=embed"
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black py-3 text-center text-secondary border-top border-secondary">
+    <p class="mb-0">© 2025 Tawakkal Key | All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

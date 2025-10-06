@@ -1,0 +1,250 @@
+/* ===================================================================
+   Tawakkal Key — style.css (Final)
+   Theme: Luxury Dark (Dark + Metallic/Light) with Emerald (#50C878)
+          and Ruby (#E0115F) accents.
+   Purpose: Complete site styles for Car Remotes / Auto Accessories
+   =================================================================== */
+
+/* ========== VARIABLES ========== */
+:root{
+  --bg-900: #07090b;
+  --bg-800: #0b1114;
+  --card-bg: rgba(255,255,255,0.02);
+  --muted: #9da6ab;
+  --metal: #e6e2d3;
+  --emerald: #50C878;
+  --ruby: #E0115F;
+  --glass: rgba(230,226,211,0.03);
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(2,6,8,0.6);
+  --transition: 180ms cubic-bezier(.2,.9,.3,1);
+  --max-width: 1200px;
+  --btn-padding: 10px 16px;
+}
+
+/* ========== RESET / BASE ========== */
+* { box-sizing: border-box; }
+html,body { height: 100%; }
+body{
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(180deg,var(--bg-900), #081018);
+  color: var(--metal);
+  line-height: 1.45;
+  scroll-behavior: smooth;
+}
+.container{ max-width: var(--max-width); margin: 0 auto; padding: 0 16px; }
+
+/* ========== TYPOGRAPHY ========== */
+h1,h2,h3,h4,h5{ color: #fff; margin: .25rem 0 .75rem 0; font-weight:700; }
+p{ margin: .25rem 0 .9rem 0; color: var(--muted); }
+.small-muted{ color: var(--muted); font-size:.92rem; }
+
+/* ========== NAVBAR ========== */
+.navbar{
+  background: linear-gradient(180deg, rgba(8,12,14,0.95), rgba(8,12,14,0.7));
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  padding: .6rem 0;
+}
+.navbar .navbar-brand{ font-weight:800; letter-spacing:.4px; color:var(--metal); }
+.navbar .nav-link{ color: var(--metal) !important; margin-right:.4rem; }
+.navbar .nav-link.active{ color: var(--emerald) !important; }
+
+/* sticky shadow on scroll */
+.navbar.scrolled{ box-shadow: 0 6px 20px rgba(0,0,0,0.6); }
+
+/* ========== BUTTONS ========== */
+.btn{
+  border-radius: 10px;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.btn:focus{ outline: 3px solid rgba(80,200,120,0.12); outline-offset: 2px; }
+
+/* Emerald primary */
+.btn-accent{
+  background: linear-gradient(90deg,var(--emerald), #3ea96b);
+  color: #06110b;
+  padding: var(--btn-padding);
+  border: 0;
+  box-shadow: 0 8px 28px rgba(80,200,120,0.06);
+}
+.btn-accent:hover{ transform: translateY(-3px); }
+
+/* Ruby variant (secondary highlight) */
+.btn-ruby{
+  background: linear-gradient(90deg,var(--ruby), #b50d4c);
+  color: #fff;
+  padding: var(--btn-padding);
+  border: 0;
+}
+.btn-outline-light{
+  background: transparent;
+  color: var(--metal);
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 8px 12px;
+}
+
+/* utility small buttons */
+.btn-sm{ padding: 6px 8px; font-size: .88rem; }
+
+/* ========== HERO ========== */
+.hero{
+  min-height: 56vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  padding: 48px 0;
+}
+.hero .lead{ color: var(--muted); }
+
+/* ========== CARDS / GLASS ========== */
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,0.03);
+  box-shadow: none;
+}
+.glass{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.008));
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* hover lift for cards */
+.card:hover{ transform: translateY(-6px); transition: transform var(--transition); box-shadow: var(--shadow); }
+
+/* ========== PRODUCT CARDS ========== */
+.product-card{
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.product-card .card-img-top{
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: calc(var(--radius) - 4px);
+  border-top-right-radius: calc(var(--radius) - 4px);
+}
+.product-card .card-body{
+  display:flex;
+  flex-direction:column;
+  gap: 8px;
+}
+.product-card h5{ margin:0; font-size: 1rem; color: var(--metal); }
+.product-card .price{ font-weight:700; color: var(--metal); }
+
+/* product meta small */
+.product-meta{ color: var(--muted); font-size: .92rem; }
+
+/* product actions */
+.product-actions{ display:flex; gap:8px; align-items:center; }
+
+/* ========== PRODUCT DETAIL GALLERY ========== */
+#gallery img#mainImg{ width:100%; border-radius: 10px; max-height:520px; object-fit:cover; }
+.thumb{ width:80px; height:60px; object-fit:cover; cursor:pointer; border-radius:6px; border:1px solid rgba(255,255,255,0.03); }
+.thumb:hover{ transform: translateY(-4px); }
+
+/* zoom on hover for desktop */
+@media (hover:hover){
+  #gallery img#mainImg:hover{ transform: scale(1.03); transition: transform 220ms ease; }
+}
+
+/* ========== FORMS ========== */
+.form-control, .form-select, textarea{
+  background: rgba(255,255,255,0.02);
+  color: var(--metal);
+  border: 1px solid rgba(255,255,255,0.04);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.form-control::placeholder{ color: rgba(255,255,255,0.35); }
+.form-control:focus, .form-select:focus { box-shadow: 0 6px 20px rgba(80,200,120,0.06); border-color: rgba(80,200,120,0.25); outline: none; }
+
+/* ========== CART / WISHLIST UI ========== */
+#cartItems .card, #wishlistItems .card{ background: transparent; border:1px solid rgba(255,255,255,0.03); padding:12px; border-radius:10px; }
+.cart-qty{ width: 90px; }
+
+/* wishlist item */
+.wish-title{ font-weight:700; color:var(--metal); }
+
+/* ========== ADMIN / TABLES ========== */
+.table-dark thead th{ color: var(--muted); border-bottom: 1px solid rgba(255,255,255,0.04); }
+.admin-list .card{ padding:10px; background: transparent; }
+
+/* ========== NAVIGATION / PAGINATION ========== */
+.pagination .page-link{
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.04);
+  color: var(--metal);
+}
+
+/* ========== FOOTER ========== */
+.footer{
+  padding: 28px 0;
+  color: var(--muted);
+  border-top: 1px solid rgba(255,255,255,0.03);
+  background: linear-gradient(180deg, rgba(0,0,0,0.6), transparent);
+}
+.footer a{ color: var(--emerald); text-decoration: none; }
+.footer a:hover{ color: var(--ruby); }
+
+/* ========== BLOG / POSTS ========== */
+.blog-card img{ height: 180px; object-fit:cover; border-radius:8px; }
+
+/* ========== RESPONSIVE GRID TWEAKS ========== */
+@media (max-width: 992px){
+  .product-card .card-img-top{ height: 180px; }
+  .hero{ padding: 36px 0; min-height: 46vh; }
+}
+@media (max-width: 576px){
+  .product-card .card-img-top{ height: 140px; }
+  .container{ padding: 0 12px; }
+  .navbar .nav-link{ padding-left:.25rem; padding-right:.25rem; font-size:.95rem; }
+}
+
+/* ========== SMALL HELPERS ========== */
+.text-accent{ color: var(--emerald) !important; }
+.text-accent-ruby{ color: var(--ruby) !important; }
+.kv { display:flex; gap:10px; align-items:center; }
+.center-vert { display:flex; align-items:center; }
+
+/* tiny badges */
+.badge-soft{ background: rgba(255,255,255,0.03); color: var(--muted); padding:6px 8px; border-radius:8px; }
+
+/* fade-in util */
+.fade-in{ opacity:0; transform: translateY(8px); transition: all 420ms var(--transition); }
+.fade-in.visible{ opacity:1; transform: none; }
+
+/* accessibility contrast helper for small text emphasis */
+.emph { color: #fff; font-weight:700; }
+
+/* ========== NOTIFICATIONS / POPUPS ========== */
+/* simple centered modal-like newsletter (if used) */
+#newsletterModal{
+  position: fixed;
+  left: 50%;
+  top: 12%;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.03);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  z-index: 1200;
+}
+
+/* ========== PRINT / REDUCE MOTION ========== */
+@media print{
+  .no-print{ display:none !important; }
+}
+@media (prefers-reduced-motion: reduce){
+  * { transition: none !important; animation: none !important; }
+}
+
+/* ========== END ========== */
